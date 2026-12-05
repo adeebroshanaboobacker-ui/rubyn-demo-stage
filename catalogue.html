@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Product Catalogue | Rubyn Bioceuticals</title>
+<meta name="description" content="Browse the Rubyn Bioceuticals product catalogue: nutraceutical and herbal formulations for bone, joint, nerve, muscle, wound care and everyday wellness.">
+<meta name="theme-color" content="#0a0d09">
+<meta property="og:title" content="Product Catalogue | Rubyn Bioceuticals">
+<meta property="og:description" content="Nutraceutical and herbal formulations for bone, joint, nerve, muscle, wound care and everyday wellness.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/logo.png">
+<link rel="icon" href="assets/icons/favicon.png" type="image/png">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-base="" data-page="catalogue" class="cat-page">
+<noscript><p class="noscript">This catalogue needs JavaScript to list products.</p></noscript>
+
+<main id="main">
+  <section class="cat-top">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Catalogue</li></ol></nav>
+      <div class="cat-top-row">
+        <div><h1>All products</h1><p class="muted">Search by name, ingredient or benefit, or narrow down by therapy area and dosage form.</p></div>
+        <p class="count" id="count" aria-live="polite"></p>
+      </div>
+      <form class="search search-lg" role="search" onsubmit="return false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 015.9 12.1l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1110.5 3zm0 2a5.5 5.5 0 100 11 5.5 5.5 0 000-11z" fill="currentColor"/></svg>
+        <input id="q" type="search" placeholder="Search products (e.g. calcium, nerve, bromelain, tablets)" aria-label="Search products" autocomplete="off">
+      </form>
+    </div>
+  </section>
+
+  <section class="catalogue" id="catalogue" aria-label="Products">
+    <div class="wrap cat-layout">
+      <aside class="side" id="side" aria-label="Filters">
+        <div class="side-block"><h2>Therapy area</h2><div class="opts" id="catList" role="group" aria-label="Therapy area"></div></div>
+        <div class="side-block"><h2>Dosage form</h2><div class="opts" id="formList" role="group" aria-label="Dosage form"></div></div>
+        <div class="side-block"><h2>Sort by</h2>
+          <select id="sort" aria-label="Sort products"><option value="featured">Featured</option><option value="az">Name A to Z</option><option value="za">Name Z to A</option><option value="cat">Therapy area</option></select>
+        </div>
+        <button class="btn btn-ghost btn-block" id="clear" type="button" hidden>Clear all filters</button>
+      </aside>
+
+      <div class="cat-main">
+        <div class="cat-bar">
+          <button class="btn btn-ghost btn-sm" id="filterBtn" type="button" aria-expanded="false" aria-controls="side">Filters <em id="fcount" hidden></em></button>
+          <div class="viewtoggle" role="group" aria-label="Layout">
+            <button type="button" class="vt on" data-view="grid" aria-pressed="true" aria-label="Grid view"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z" fill="currentColor"/></svg></button>
+            <button type="button" class="vt" data-view="list" aria-pressed="false" aria-label="List view"><svg viewBox="0 0 24 24"><path d="M4 5h16v4H4zm0 5h16v4H4zm0 5h16v4H4z" fill="currentColor"/></svg></button>
+          </div>
+        </div>
+        <div class="grid loading" id="grid" aria-live="polite"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+        <div class="empty" id="empty" hidden>
+          <h3>No products match your search</h3>
+          <p>Try a different keyword such as an ingredient, or clear the filters.</p>
+          <button class="btn" id="emptyClear" type="button">Show all products</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
